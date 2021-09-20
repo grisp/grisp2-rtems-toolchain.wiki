@@ -1,5 +1,7 @@
-Welcome to the grisp2-rtems-toolchain wiki!
+Welcome to the GRiSP RTEMS Toolchain wiki!
 
-# Boot Loader
+# GRiSP 2
 
-* [[Updating the Boot Loader]]
+## Boot Loader
+
+* [[Updating the Boot Loader for GRiSP 2]]
